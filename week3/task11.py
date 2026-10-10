@@ -1,5 +1,5 @@
 def user(name):
-    print("Hello", name)
+    print("Hello", a)
 a=input("Enter your name: ")
-print(user())
+user(a)
     
